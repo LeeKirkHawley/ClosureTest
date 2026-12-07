@@ -14,7 +14,7 @@ class Application
         Console.WriteLine($"Number was {numbersOverNumber}");
     }
 
-    public int GetNumbersOverNumber(int number) =>
+    public int GetNumbersOverNumber(int number) => SomeNumbers.Count(n => n > number);
         // number is in the closure - that's what the test is.
-        SomeNumbers.Count(n => n > number);
+        
 }
