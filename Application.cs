@@ -10,11 +10,13 @@ class Application
 
     public void Run()
     {
-        var numbersOverNumber = GetNumbersOverNumber(400);
-        Console.WriteLine($"Number was {numbersOverNumber}");
+        const int number = 400;
+        int numbersOverNumber = GetNumbersOverNumber(number);
+        Console.WriteLine($"Number was {number}, Numbers over it: {numbersOverNumber}");
     }
 
-    public int GetNumbersOverNumber(int number) => SomeNumbers.Count(n => n > number);
+    public int GetNumbersOverNumber(int number) => 
+        SomeNumbers.Count(n => n > number);
         // number is in the closure - that's what the test is.
         
 }
