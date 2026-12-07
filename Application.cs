@@ -15,5 +15,6 @@ class Application
     }
 
     public int GetNumbersOverNumber(int number) =>
+        // number is in the closure. 
         SomeNumbers.Count(n => n > number);
 }
