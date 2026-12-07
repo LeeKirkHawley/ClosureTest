@@ -10,8 +10,9 @@ class Application
 
     public void Run()
     {
-        var numbersOverNumber = GetNumbersOverNumber(400);
-        Console.WriteLine($"Number was {numbersOverNumber}");
+        int number = 400;
+        var numbersOverNumber = GetNumbersOverNumber(number);
+        Console.WriteLine($"The Number was {number}, Numbers over it: {numbersOverNumber}");
     }
 
     public int GetNumbersOverNumber(int number) => SomeNumbers.Count(n => n > number);
